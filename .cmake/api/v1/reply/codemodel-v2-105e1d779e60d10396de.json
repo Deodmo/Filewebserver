@@ -1,0 +1,189 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-fe894c3e259bcdf63116.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src/webserver",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.webserver-Debug-c08adbffa85440f50b6e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src/webserver",
+					"targetIndexes" : 
+					[
+						0,
+						7
+					]
+				},
+				{
+					"build" : "tests",
+					"childIndexes" : 
+					[
+						3,
+						4
+					],
+					"jsonFile" : "directory-tests-Debug-b01f6abb0ab61427ef3b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests"
+				},
+				{
+					"build" : "tests/unit",
+					"jsonFile" : "directory-tests.unit-Debug-4ac8c025c276fb39190f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "tests/unit",
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						4,
+						5
+					]
+				},
+				{
+					"build" : "tests/integration",
+					"jsonFile" : "directory-tests.integration-Debug-eee40bc7e66a7d94f52a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "tests/integration",
+					"targetIndexes" : 
+					[
+						2,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "My_FileWebServer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "WebServerCore::@f2bdc786ccb7feda7e4d",
+					"jsonFile" : "target-WebServerCore-Debug-de3d0c7c2bb4f52a6ad8.json",
+					"name" : "WebServerCore",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "test_config::@17bd492d087794b9594e",
+					"jsonFile" : "target-test_config-Debug-69af61a88c5a7c4838fe.json",
+					"name" : "test_config",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "test_http_conn::@a40f6d277e0496dfeabf",
+					"jsonFile" : "target-test_http_conn-Debug-2f0c4c4ecc650606039a.json",
+					"name" : "test_http_conn",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "test_lock::@17bd492d087794b9594e",
+					"jsonFile" : "target-test_lock-Debug-4dc8843a31c4ec6757d7.json",
+					"name" : "test_lock",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "test_log::@17bd492d087794b9594e",
+					"jsonFile" : "target-test_log-Debug-8cab592761403bb68782.json",
+					"name" : "test_log",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "test_threadpool::@17bd492d087794b9594e",
+					"jsonFile" : "target-test_threadpool-Debug-b0a28480730e5439dfee.json",
+					"name" : "test_threadpool",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "test_upload::@a40f6d277e0496dfeabf",
+					"jsonFile" : "target-test_upload-Debug-ca78fc2cc9af08d9533d.json",
+					"name" : "test_upload",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "webserver::@f2bdc786ccb7feda7e4d",
+					"jsonFile" : "target-webserver-Debug-70c2dd1448bdc8ea2649.json",
+					"name" : "webserver",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jiazige/My_FileWebServer/build",
+		"source" : "/home/jiazige/My_FileWebServer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

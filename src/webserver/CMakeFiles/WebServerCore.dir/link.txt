@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libWebServerCore.a CMakeFiles/WebServerCore.dir/CGImysql/sql_connection_pool.cpp.o CMakeFiles/WebServerCore.dir/config/config.cpp.o CMakeFiles/WebServerCore.dir/http/http_conn.cpp.o CMakeFiles/WebServerCore.dir/log/log.cpp.o CMakeFiles/WebServerCore.dir/timer/lst_timer.cpp.o CMakeFiles/WebServerCore.dir/upload/upload.cpp.o
+/usr/bin/ranlib ../../lib/libWebServerCore.a

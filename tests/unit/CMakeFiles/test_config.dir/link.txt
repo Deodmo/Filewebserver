@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/test_config.dir/test_config.cpp.o -o ../bin/test_config  ../../lib/libWebServerCore.a /usr/lib/x86_64-linux-gnu/libmysqlclient.so /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 

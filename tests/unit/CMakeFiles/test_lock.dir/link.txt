@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/test_lock.dir/test_lock.cpp.o -o ../bin/test_lock  ../../lib/libWebServerCore.a /usr/lib/x86_64-linux-gnu/libmysqlclient.so /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 

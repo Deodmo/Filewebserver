@@ -1,0 +1,5 @@
+if(EXISTS "/home/jiazige/My_FileWebServer/build/tests/unit/test_threadpool[1]_tests.cmake")
+  include("/home/jiazige/My_FileWebServer/build/tests/unit/test_threadpool[1]_tests.cmake")
+else()
+  add_test(test_threadpool_NOT_BUILT test_threadpool_NOT_BUILT)
+endif()

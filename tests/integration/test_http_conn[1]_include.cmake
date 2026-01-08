@@ -1,0 +1,5 @@
+if(EXISTS "/home/jiazige/My_FileWebServer/build/tests/integration/test_http_conn[1]_tests.cmake")
+  include("/home/jiazige/My_FileWebServer/build/tests/integration/test_http_conn[1]_tests.cmake")
+else()
+  add_test(test_http_conn_NOT_BUILT test_http_conn_NOT_BUILT)
+endif()

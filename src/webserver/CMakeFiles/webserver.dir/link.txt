@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/webserver.dir/main.cpp.o CMakeFiles/webserver.dir/webserver.cpp.o -o ../../bin/webserver  ../../lib/libWebServerCore.a /usr/lib/x86_64-linux-gnu/libmysqlclient.so 

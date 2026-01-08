@@ -1,0 +1,5 @@
+if(EXISTS "/home/jiazige/My_FileWebServer/build/tests/unit/test_timer[1]_tests.cmake")
+  include("/home/jiazige/My_FileWebServer/build/tests/unit/test_timer[1]_tests.cmake")
+else()
+  add_test(test_timer_NOT_BUILT test_timer_NOT_BUILT)
+endif()

@@ -1,0 +1,4 @@
+2025-08-23 23:29:31.691215 [DEBUG] This is a debug message 123
+2025-08-23 23:29:31.691225 [INFO] This is an info message
+2025-08-23 23:29:31.691227 [WARN] This is a warning test
+2025-08-23 23:29:31.691228 [ERROR] This is an error

@@ -1,0 +1,4 @@
+2025-08-23 23:29:31.691286 [DEBUG] Debug macro test 456
+2025-08-23 23:29:31.691294 [INFO] Info macro test
+2025-08-23 23:29:31.691297 [WARN] Warn macro test macro
+2025-08-23 23:29:31.691300 [ERROR] Error macro test

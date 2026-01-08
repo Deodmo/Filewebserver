@@ -1,0 +1,5 @@
+if(EXISTS "/home/jiazige/My_FileWebServer/build/tests/integration/test_upload[1]_tests.cmake")
+  include("/home/jiazige/My_FileWebServer/build/tests/integration/test_upload[1]_tests.cmake")
+else()
+  add_test(test_upload_NOT_BUILT test_upload_NOT_BUILT)
+endif()
