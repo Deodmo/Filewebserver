@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "bin/test_http_conn"
+			"path" : "tests/bin/test_threadpool"
 		}
 	],
 	"backtrace" : 1,
@@ -13,12 +13,11 @@
 			"add_executable",
 			"target_link_libraries",
 			"__gtest_define_backwards_compatible_library_targets",
-			"find_package",
-			"include_directories"
+			"find_package"
 		],
 		"files" : 
 		[
-			"tests/integration/CMakeLists.txt",
+			"tests/unit/CMakeLists.txt",
 			"src/webserver/CMakeLists.txt",
 			"/usr/share/cmake-3.28/Modules/FindGTest.cmake",
 			"CMakeLists.txt"
@@ -31,13 +30,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 5,
+				"line" : 36,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 6,
+				"line" : 40,
 				"parent" : 0
 			},
 			{
@@ -46,7 +45,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 22,
+				"line" : 30,
 				"parent" : 3
 			},
 			{
@@ -55,7 +54,7 @@
 			{
 				"command" : 3,
 				"file" : 3,
-				"line" : 46,
+				"line" : 28,
 				"parent" : 5
 			},
 			{
@@ -79,12 +78,6 @@
 				"file" : 2,
 				"line" : 181,
 				"parent" : 8
-			},
-			{
-				"command" : 4,
-				"file" : 3,
-				"line" : 18,
-				"parent" : 5
 			}
 		]
 	},
@@ -94,7 +87,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -std=c++17"
+					"fragment" : "-g -std=c++14"
 				},
 				{
 					"backtrace" : 2,
@@ -104,20 +97,8 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 11,
+					"backtrace" : 2,
 					"path" : "/home/jiazige/My_FileWebServer/include"
-				},
-				{
-					"backtrace" : 11,
-					"path" : "/home/jiazige/My_FileWebServer/third_party"
-				},
-				{
-					"backtrace" : 11,
-					"path" : "/home/jiazige/My_FileWebServer/include/webserver"
-				},
-				{
-					"backtrace" : 11,
-					"path" : "/home/jiazige/My_FileWebServer/include/webserver/lock"
 				}
 			],
 			"language" : "CXX",
@@ -127,7 +108,7 @@
 				[
 					2
 				],
-				"standard" : "17"
+				"standard" : "14"
 			},
 			"sourceIndexes" : 
 			[
@@ -142,7 +123,7 @@
 			"id" : "WebServerCore::@f2bdc786ccb7feda7e4d"
 		}
 	],
-	"id" : "test_http_conn::@a40f6d277e0496dfeabf",
+	"id" : "test_threadpool::@17bd492d087794b9594e",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -178,12 +159,12 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "test_http_conn",
-	"nameOnDisk" : "test_http_conn",
+	"name" : "test_threadpool",
+	"nameOnDisk" : "test_threadpool",
 	"paths" : 
 	{
-		"build" : "tests/integration",
-		"source" : "tests/integration"
+		"build" : "tests/unit",
+		"source" : "tests/unit"
 	},
 	"sourceGroups" : 
 	[
@@ -200,7 +181,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "tests/integration/test_http_conn.cpp",
+			"path" : "tests/unit/test_threadpool.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],

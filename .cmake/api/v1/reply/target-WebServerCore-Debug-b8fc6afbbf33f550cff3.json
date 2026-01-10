@@ -13,13 +13,11 @@
 		[
 			"add_library",
 			"install",
-			"include_directories",
 			"target_include_directories"
 		],
 		"files" : 
 		[
-			"src/webserver/CMakeLists.txt",
-			"CMakeLists.txt"
+			"src/webserver/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -35,22 +33,19 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 38,
+				"line" : 46,
 				"parent" : 0
 			},
 			{
-				"file" : 1
+				"command" : 2,
+				"file" : 0,
+				"line" : 14,
+				"parent" : 0
 			},
 			{
 				"command" : 2,
-				"file" : 1,
-				"line" : 18,
-				"parent" : 3
-			},
-			{
-				"command" : 3,
 				"file" : 0,
-				"line" : 21,
+				"line" : 29,
 				"parent" : 0
 			}
 		]
@@ -67,23 +62,15 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 4,
+					"backtrace" : 3,
 					"path" : "/home/jiazige/My_FileWebServer/include"
 				},
 				{
-					"backtrace" : 4,
-					"path" : "/home/jiazige/My_FileWebServer/third_party"
+					"backtrace" : 3,
+					"path" : "/home/jiazige/My_FileWebServer/src/webserver"
 				},
 				{
 					"backtrace" : 4,
-					"path" : "/home/jiazige/My_FileWebServer/include/webserver"
-				},
-				{
-					"backtrace" : 4,
-					"path" : "/home/jiazige/My_FileWebServer/include/webserver/lock"
-				},
-				{
-					"backtrace" : 5,
 					"path" : "/usr/include/mysql"
 				}
 			],

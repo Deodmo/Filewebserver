@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock
+CXX_INCLUDES = -I/home/jiazige/My_FileWebServer/include
 
 CXX_FLAGS = -g -std=c++14 -DGTEST_HAS_PTHREAD=1
 

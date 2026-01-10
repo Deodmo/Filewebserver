@@ -1,85 +1,85 @@
 [
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/CGImysql/sql_connection_pool.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/CGImysql/sql_connection_pool.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/CGImysql/sql_connection_pool.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/CGImysql/sql_connection_pool.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/CGImysql/sql_connection_pool.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/CGImysql/sql_connection_pool.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/config/config.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/config/config.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/config/config.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/config/config.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/config/config.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/config/config.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/http/http_conn.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/http/http_conn.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/http/http_conn.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/http/http_conn.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/http/http_conn.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/http/http_conn.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/log/log.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/log/log.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/log/log.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/log/log.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/log/log.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/log/log.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/timer/lst_timer.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/timer/lst_timer.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/timer/lst_timer.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/timer/lst_timer.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/timer/lst_timer.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/timer/lst_timer.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/upload/upload.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/upload/upload.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/src/webserver -I/usr/include/mysql -g -std=c++17 -o CMakeFiles/WebServerCore.dir/upload/upload.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/upload/upload.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/upload/upload.cpp",
   "output": "src/webserver/CMakeFiles/WebServerCore.dir/upload/upload.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++17 -o CMakeFiles/webserver.dir/main.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/main.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++17 -o CMakeFiles/webserver.dir/main.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/main.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/main.cpp",
   "output": "src/webserver/CMakeFiles/webserver.dir/main.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/src/webserver",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++17 -o CMakeFiles/webserver.dir/webserver.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/webserver.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++17 -o CMakeFiles/webserver.dir/webserver.cpp.o -c /home/jiazige/My_FileWebServer/src/webserver/webserver.cpp",
   "file": "/home/jiazige/My_FileWebServer/src/webserver/webserver.cpp",
   "output": "src/webserver/CMakeFiles/webserver.dir/webserver.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/unit",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_config.dir/test_config.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_config.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_config.dir/test_config.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_config.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/unit/test_config.cpp",
   "output": "tests/unit/CMakeFiles/test_config.dir/test_config.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/unit",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_log.dir/test_log.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_log.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_log.dir/test_log.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_log.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/unit/test_log.cpp",
   "output": "tests/unit/CMakeFiles/test_log.dir/test_log.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/unit",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_threadpool.dir/test_threadpool.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_threadpool.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_threadpool.dir/test_threadpool.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_threadpool.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/unit/test_threadpool.cpp",
   "output": "tests/unit/CMakeFiles/test_threadpool.dir/test_threadpool.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/unit",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_lock.dir/test_lock.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_lock.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++14 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_lock.dir/test_lock.cpp.o -c /home/jiazige/My_FileWebServer/tests/unit/test_lock.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/unit/test_lock.cpp",
   "output": "tests/unit/CMakeFiles/test_lock.dir/test_lock.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/integration",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_http_conn.dir/test_http_conn.cpp.o -c /home/jiazige/My_FileWebServer/tests/integration/test_http_conn.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_http_conn.dir/test_http_conn.cpp.o -c /home/jiazige/My_FileWebServer/tests/integration/test_http_conn.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/integration/test_http_conn.cpp",
   "output": "tests/integration/CMakeFiles/test_http_conn.dir/test_http_conn.cpp.o"
 },
 {
   "directory": "/home/jiazige/My_FileWebServer/build/tests/integration",
-  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -I/home/jiazige/My_FileWebServer/third_party -I/home/jiazige/My_FileWebServer/include/webserver -I/home/jiazige/My_FileWebServer/include/webserver/lock -g -std=c++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_upload.dir/test_upload.cpp.o -c /home/jiazige/My_FileWebServer/tests/integration/test_upload.cpp",
+  "command": "/usr/bin/g++  -I/home/jiazige/My_FileWebServer/include -g -std=c++17 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/test_upload.dir/test_upload.cpp.o -c /home/jiazige/My_FileWebServer/tests/integration/test_upload.cpp",
   "file": "/home/jiazige/My_FileWebServer/tests/integration/test_upload.cpp",
   "output": "tests/integration/CMakeFiles/test_upload.dir/test_upload.cpp.o"
 }
